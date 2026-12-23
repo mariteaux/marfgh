@@ -1,9 +1,6 @@
 (guitar)
 (skin)
-(song
-   (wellthoughtouttwinkles (price 200))
-   (lilslugger (price 200))
-   (entangled (price 200)))
+(song)
 (character)
 (outfit)
 (video
